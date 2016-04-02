@@ -1,5 +1,3 @@
-# Android 插件化开发
-
 ## 一、背景
 
 在[猿辅导](www.yudanfudao.com) android app 的实际开发维护中遇到两个问题：
